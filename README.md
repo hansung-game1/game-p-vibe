@@ -56,6 +56,6 @@ AI는 여러 파일을 한꺼번에 고치다가 잘 되던 것까지 망가뜨�
 
 ## 제출
 
-- 네이버 카페 **[cafe.naver.com/hsugame](https://cafe.naver.com/hsugame)** 의 **26 겨울특강** 게시판
+- 네이버 카페 **[cafe.naver.com/hsugame](https://cafe.naver.com/hsugame)** 의 **내 게시판**(**A그룹 · B그룹 아래 내 이름 게시판**). 질문도 같은 게시판에 올립니다
 - 제목: `바이브코딩_V1_123456홍길동` (단계 번호, 학번+이름 붙여쓰기)
 - 각 단계 문서의 「과제」대로 올리고, **GitHub에 Push** 까지 해야 제출입니다 (Claude에게 시켜서)
